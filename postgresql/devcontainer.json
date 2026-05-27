@@ -1,0 +1,14 @@
+{
+  "name": "My Postgres Dev Environment",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "postgres",
+  "workspaceFolder": "/workspace",
+  "forwardPorts": [5432, 6060],
+  "portsAttributes": {
+    "5050": {
+      "label": "pgAdmin UI",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "runServices": ["postgres", "pgadmin"]  // 👈 explicitly start both
+}
